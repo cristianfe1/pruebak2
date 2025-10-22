@@ -1,0 +1,12 @@
+#dependencias api
+fastapi
+uvicorn
+
+#dependias ai
+openai
+python-dotenv
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+pyarrow

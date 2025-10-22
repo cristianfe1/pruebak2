@@ -1,0 +1,23 @@
+# Entorno y dependencias
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de configuración sensibles
+.env
+
+# Archivos y carpetas generados por el sistema
+faiss_index.bin
+faiss_index.bin.meta.npy
+
+# Archivos temporales y del sistema
+.DS_Store
+*.swp
+
+# Archivos y carpetas de Docker que NO deben subirse (pero NO ignores Dockerfile ni docker-compose.yml)
+# (No ignores docker-compose.yml ni Dockerfile)
+
+# Archivos de usuario
+*.log
+
+# Mantén todo lo necesario para Docker y despliegue
